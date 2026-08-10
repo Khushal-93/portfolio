@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "name": "Khushal Gorkharam Choudhary",
+    "shortName": "Khushal",
+    "tagline": "IT Engineering Student | Aspiring Software Developer | C++ & Web Technology Enthusiast",
+    "role": "Full-Stack & Web3 Developer",
+    "specialization": "Full-Stack Web3, AI Systems & Embedded Engineering",
+    "location": "Pune, Maharashtra, India (Pimpri Chinchwad)",
+    "yearsOfExperience": "2nd Year B.Tech",
+    "bio": "Second-year B.Tech IT student at Nutan Maharashtra Institute of Engineering and Technology (Talegaon Dabhade), Pune. Started with C++ fundamentals and web basics, now builds real, working products rather than just studying theory — including a blockchain-based deposit platform with live smart contracts on Stellar, an AI-powered deepfake detector, and an autonomous embedded robotics system. Comfortable picking up new tech fast and implementing it as needed. Confident, fluent public speaker — comfortable presenting on stage. Passionate about learning and open to software development internship opportunities.",
+    "avatarSvg": "<svg viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"#141414\" stroke=\"url(#avatarGlow)\" stroke-width=\"3\"/><text x=\"50\" y=\"60\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"900\" fill=\"url(#chromeText)\" text-anchor=\"middle\">KC</text><defs><linearGradient id=\"avatarGlow\" x1=\"0\" y1=\"0\" x2=\"100\" y2=\"100\"><stop offset=\"0%\" stop-color=\"#9333EA\"/><stop offset=\"50%\" stop-color=\"#EC4899\"/><stop offset=\"100%\" stop-color=\"#F97316\"/></linearGradient><linearGradient id=\"chromeText\" x1=\"50\" y1=\"30\" x2=\"50\" y2=\"70\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0%\" stop-color=\"#FFFFFF\"/><stop offset=\"50%\" stop-color=\"#BBCCD7\"/><stop offset=\"100%\" stop-color=\"#646973\"/></linearGradient></defs></svg>",
+    "avatarImage": "/avatar.jpg",
+    "availabilityStatus": "Open for Software Development & Web3 Internships",
+    "social": {
+      "github": "https://github.com/Khushal-93",
+      "linkedin": "https://www.linkedin.com/in/khushal-choudhary-a022b6374/",
+      "twitter": "https://x.com/digikhushal",
+      "email": "khushallinkedin11@gmail.com",
+      "instagram": "",
+      "phone": "",
+      "website": ""
+    }
+  },
+  "skills": {
+    "categories": [
+      {
+        "name": "Web & Frontend Development",
+        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "HTML5", "CSS3", "Progressive Web Apps (PWA)"]
+      },
+      {
+        "name": "Blockchain & Smart Contracts",
+        "items": ["Soroban SDK", "Stellar Network", "Rust (Smart Contracts)", "Freighter Wallet Integration", "dApp Development"]
+      },
+      {
+        "name": "AI, ML & Media Verification",
+        "items": ["Python", "FastAPI", "Flask", "PyTorch", "TensorFlow", "OpenCV", "Vision Transformers (ViT)", "CNNs", "AI-Assisted Dev (Copilot, Claude)"]
+      },
+      {
+        "name": "Core Languages & Systems",
+        "items": ["C++", "Python", "Rust", "TypeScript", "JavaScript", "Embedded C / Arduino"]
+      },
+      {
+        "name": "Backend & Cloud Services",
+        "items": ["FastAPI", "Flask", "Firebase Authentication", "REST APIs", "Vercel Deployment", "Docker", "Google Cloud Compute", "Google Cloud Pub/Sub"]
+      },
+      {
+        "name": "Embedded Systems & Hardware",
+        "items": ["Arduino UNO", "HC-SR04 Ultrasonic Sensors", "IR Sensors", "L298N / L293D Motor Drivers", "Servo Motors", "Hardware Assembly & Circuit Wiring"]
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Self-Employed / Client Work",
+      "role": "Freelance Full-Stack & Web3 Developer",
+      "period": "Sep 2025 – Present",
+      "location": "Remote (Pune, India)",
+      "summary": "Delivered production-grade full-stack web applications, offline-first PWAs, and decentralized dApps for clients and independent initiatives.",
+      "highlights": [
+        "Architected & Deployed Offline-First PWA: Developed a progressive web application for a local furniture enterprise, digitizing field expense tracking across active construction sites and eliminating paper receipt loss.",
+        "End-to-End Full-Stack & Web3 Delivery: Managed full product lifecycles for client applications and independent dApps, encompassing UI/UX design, smart contract engineering, and backend RESTful API deployment.",
+        "Production-Grade Frontend & Microservices: Engineered responsive, high-performance web applications using Next.js, React, and Python (FastAPI), optimizing asset bundles and execution time for low-latency mobile load speeds.",
+        "Stakeholder Collaboration & Automation: Partnered directly with business owners to translate complex operational requirements into scalable software systems and automated operational workflows."
+      ]
+    },
+    {
+      "company": "GirlScript Summer of Code (GSSoC)",
+      "role": "Selected Contributor & Mentee",
+      "period": "2026",
+      "location": "Open Source / Remote",
+      "summary": "Selected to contribute to open-source software projects under community mentorship and guidance.",
+      "highlights": [
+        "Selected contributor and mentee for GSSoC 2026, collaborating with open-source communities.",
+        "Actively contributing code, fixing issues, and building features in community repositories.",
+        "Engaged in Git/GitHub pull-request workflows, code reviews, and open-source best practices."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "sured-deposit",
+      "title": "SureDeposit (SureD)",
+      "subtitle": "Decentralized Rental Deposit Escrow Platform",
+      "description": "A trustless Web3 escrow dApp built on the Stellar network that automates rental security deposits through Soroban smart contracts without relying on traditional banking intermediaries. Submitted to Innovate 4 Impact – AI SDG Global Hackathon 2026 (Team Obscura, ID I4I 282).",
+      "stack": ["Rust", "Soroban SDK", "Stellar", "Next.js", "TypeScript", "Tailwind CSS", "Freighter Wallet"],
+      "role": "Full-Stack & Smart Contract Developer",
+      "year": "2026",
+      "link": "https://sure-d.vercel.app/",
+      "github": "https://github.com/Khushal-93/SureD",
+      "image": "",
+      "highlight": true,
+      "metrics": ["Live on Stellar", "Soroban Smart Contracts", "Freighter Wallet Auth"]
+    },
+    {
+      "id": "truth-seeker",
+      "title": "Truth Seeker (DeepGuard)",
+      "subtitle": "AI-Powered Deepfake & Media Manipulation Detector",
+      "description": "An AI media verification platform designed to analyze image and video uploads for spatial artifacts and synthetic manipulation in real time, delivering authenticity confidence scores in under 2 seconds to combat misinformation and identity fraud.",
+      "stack": ["React", "TypeScript", "Python", "FastAPI", "PyTorch", "OpenCV", "Vision Transformers", "Firebase Auth", "Vercel"],
+      "role": "Frontend & UI Lead (Team of 4)",
+      "year": "2025",
+      "link": "https://deepguard-psi.vercel.app/",
+      "github": "https://github.com/Khushal-93/truth-seeker",
+      "image": "",
+      "highlight": true,
+      "metrics": ["<2s Inference Speed", "Image & Video Detection", "Confidence Scoring"]
+    },
+    {
+      "id": "wall-e-robot",
+      "title": "WALL-E",
+      "subtitle": "Autonomous Obstacle-Avoiding Robot",
+      "description": "An autonomous obstacle-avoiding embedded robot engineered with Arduino UNO, ultrasonic/IR sensors, and motor driver modules. Features real-time distance calculation, 180°/360° servo environment scanning, and a self-decision collision avoidance algorithm.",
+      "stack": ["Arduino UNO", "C++ / Embedded C", "HC-SR04 Ultrasonic Sensor", "L298N/L293D Drivers", "Servo Motor", "IR Sensor"],
+      "role": "Hardware Assembly & Circuit Integration (Team of 6)",
+      "year": "2025",
+      "link": "",
+      "github": "https://github.com/Khushal-93/WALL-E",
+      "image": "",
+      "highlight": true,
+      "metrics": ["Self-Decision Navigation", "180° Servo Scan", "Real-Time Sensor Loop"]
+    },
+    {
+      "id": "citiq-ai",
+      "title": "Citiq",
+      "subtitle": "AI-Powered Coding Assistant",
+      "description": "An intelligent, developer-focused coding assistant built solo to streamline programming workflows, generate context-aware code suggestions, and assist with debugging across modern web and systems stacks.",
+      "stack": ["Python", "React", "TypeScript", "AI / LLM Integration", "REST APIs", "Tailwind CSS"],
+      "role": "Solo Creator & Developer",
+      "year": "2026",
+      "link": "",
+      "github": "",
+      "image": "",
+      "highlight": false,
+      "metrics": ["Solo Initiative", "Context-Aware Assistant", "Under Active Development"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Information Technology",
+      "institution": "PCET's Nutan Maharashtra Institute of Engineering and Technology (NMIET), Talegaon Dabhade, Pune",
+      "period": "Sept 2025 – Sept 2029",
+      "location": "Pune, Maharashtra, India",
+      "score": "Second-Year Student",
+      "details": [
+        "Core focus on C++ fundamentals, Web Technologies, Blockchain (Soroban / Stellar), AI/ML integration, and Embedded Systems.",
+        "Selected Contributor / Mentee for GirlScript Summer of Code (GSSoC) 2026.",
+        "Hackathon Participant: Innovate 4 Impact – AI SDG Global Hackathon 2026 (Team Obscura) & Synapse Hackathon."
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "quote": "Collaborating with Khushal on the Truth Seeker (DeepGuard) deepfake detection platform was fantastic. He took full ownership of the frontend and UI, ensuring our FastAPI endpoints and ML models integrated smoothly with real-time confidence scores.",
+      "name": "TUSHAR KUMAR",
+      "role": "AI MODEL & INTEGRATION LEAD",
+      "company": "Truth Seeker Project Team",
+      "avatarColor": "#9333EA"
+    },
+    {
+      "id": "test-2",
+      "quote": "Khushal handled the complete hardware assembly, wiring, and sensor calibration for our WALL-E autonomous robot. His hands-on troubleshooting made the obstacle avoidance algorithm run seamlessly on the Arduino UNO.",
+      "name": "OM JOSHI",
+      "role": "EMBEDDED ROBOTICS TEAMMATE",
+      "company": "WALL-E Project Team",
+      "avatarColor": "#EC4899"
+    },
+    {
+      "id": "test-3",
+      "quote": "Khushal brings tremendous enthusiasm and speed to Web3 and smart contract development. Building the SureDeposit escrow platform on Stellar Soroban with him proved his ability to turn complex blockchain logic into a clean user experience.",
+      "name": "TEAM OBSCURA",
+      "role": "HACKATHON COLLABORATORS",
+      "company": "Innovate 4 Impact Global Hackathon 2026",
+      "avatarColor": "#F97316"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0C0C0C"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#borderGlow)" stroke-width="2"/>
+  <path d="M22 18V46M22 32L40 18M28 27L42 46" stroke="url(#chromeGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="chromeGrad" x1="22" y1="18" x2="42" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#BBCCD7"/>
+      <stop offset="100%" stop-color="#646973"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+</svg>

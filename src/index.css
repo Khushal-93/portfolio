@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Kanit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Fira Code', 'JetBrains Mono', monospace;
+    --font-antic: 'Antic', sans-serif;
+    --lime: #C3E41D;
+    --lime-glow: rgba(195, 228, 29, 0.4);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #000000;
+    color: #F3F4F6;
+    font-family: 'Kanit', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: #000000;
+    color: #F3F4F6;
+    overflow-x: hidden;
+  }
+
+  /* Universal section anchor scroll offset */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+
+  #hero {
+    scroll-margin-top: 0;
+  }
+
+  /* Custom subtle scrollbar with Lime hint */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #222222;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C3E41D;
+  }
+}
+
+/* Chrome / Silver / Lime Gradient Headings */
+.hero-heading {
+  background: linear-gradient(180deg, #FFFFFF 0%, #E5E7EB 50%, #9CA3AF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.chrome-heading {
+  background: linear-gradient(180deg, #FFFFFF 0%, #D4D4D8 40%, #71717A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lime-heading {
+  color: #C3E41D;
+  text-shadow: 0 0 35px rgba(195, 228, 29, 0.35);
+}
+
+.lime-text-gradient {
+  background: linear-gradient(135deg, #C3E41D 0%, #E4F86A 50%, #A6CE05 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Lime Buttons & Glows */
+.accent-btn-gradient,
+.lime-btn {
+  background: #C3E41D;
+  color: #000000;
+  font-weight: 700;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 20px rgba(195, 228, 29, 0.25);
+}
+
+.accent-btn-gradient:hover,
+.lime-btn:hover {
+  background: #D4F835;
+  box-shadow: 0 0 35px rgba(195, 228, 29, 0.55);
+  transform: translateY(-2px);
+  color: #000000;
+}
+
+.accent-btn-gradient:active,
+.lime-btn:active {
+  transform: translateY(0);
+}
+
+/* Secondary Cyber Button */
+.cyber-btn {
+  background: #0D0D0D;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #E5E7EB;
+  transition: all 0.25s ease;
+}
+
+.cyber-btn:hover {
+  border-color: rgba(195, 228, 29, 0.6);
+  color: #C3E41D;
+  box-shadow: 0 0 20px rgba(195, 228, 29, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Dark Minimalist Card Styling */
+.dark-card {
+  background: #0A0A0A;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dark-card:hover {
+  border-color: rgba(195, 228, 29, 0.4);
+  box-shadow: 0 12px 35px -10px rgba(195, 228, 29, 0.15);
+}
+
+.dark-card-interactive {
+  background: linear-gradient(180deg, #0F0F0F 0%, #070707 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+.dark-card-interactive:hover {
+  border-color: rgba(195, 228, 29, 0.5);
+  box-shadow: 0 14px 40px -10px rgba(195, 228, 29, 0.22);
+  transform: translateY(-3px);
+}
+
+/* Lime Monospace Tag Pill */
+.lime-tag {
+  font-family: 'Fira Code', monospace;
+  background: rgba(195, 228, 29, 0.08);
+  color: #C3E41D;
+  border: 1px solid rgba(195, 228, 29, 0.25);
+}
+
+/* Background Grids & Ambient Lighting */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+}
+
+.bg-dots-pattern {
+  background-image: radial-gradient(rgba(195, 228, 29, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Testimonials Marquee Animation (CSS-only infinite right-to-left) */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Reduced Motion Handling */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 1rem;
+  }
+  
+  .animate-marquee > * {
+    scroll-snap-align: start;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Safe text wrapping */
+.safe-text-wrap {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
