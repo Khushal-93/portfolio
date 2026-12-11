@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React_18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 18" />
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
@@ -50,7 +50,7 @@ Featuring interactive **React Bits 3D components**, custom **GSAP cursor spotlig
 
 | Category | Technologies |
 |---|---|
-| **Frontend Core** | React 18, TypeScript, Vite |
+| **Frontend Core** | React 19, TypeScript, Vite |
 | **Styling & Theme** | Tailwind CSS v4, Custom CSS Variables (`#C3E41D` Cyber Lime) |
 | **Animations & 3D** | GSAP (GreenSock), Framer Motion |
 | **Icons & Typography** | Lucide React, Custom Brand SVGs, Fira Code, Kanit, Antic |
@@ -166,5 +166,5 @@ portfolio/
 ---
 
 <div align="center">
-  <sub>Built with ❤️ using React 18, TypeScript, Vite & Tailwind CSS</sub>
+  <sub>Built with ❤️ using React 19, TypeScript, Vite & Tailwind CSS</sub>
 </div>
